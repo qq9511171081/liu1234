@@ -197,5 +197,13 @@ highScoreEl.textContent = highScore;
 
 // ===== 按鈕 =====
 
-startBtn.addEventListener("click", startGame);
+startBtn.addEventListener("click",()=>{
+
+ruleModal.classList.add("show");
 restartBtn.addEventListener("click", startGame);
+});
+
+
+const ruleModal = document.getElementById("ruleModal");
+const ruleStart = document.getElementById("ruleStart");
+const countdown = document.getElementById("countdown");
